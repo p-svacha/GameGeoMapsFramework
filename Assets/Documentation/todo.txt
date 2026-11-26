@@ -12,7 +12,6 @@
 
 - new attribute affecting sprint speed
 
-- race types: Fixed Route, Laps, A -> B (free route), Collect all checkpoints (OL/Dijkstra)
 - race modifers: starting money, transport allowed y/n, shopping allowed y/n, etc.
 
 - hunger

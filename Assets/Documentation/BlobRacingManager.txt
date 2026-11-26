@@ -1,0 +1,7 @@
+Main Series:
+
+A) Champion's Series (1 instance, 12 teams, 2-4 down, 20 races of different types) - fixed ruleset with voted changes (like motorsport manager)
+B) Pro Series B (2 instances, 16 teams, 2-4 up / 4-8 down, 20 races of different types) - fixed ruleset with voted changes (like motorsport manager)
+C) Advanced Series (4 instances, 20 teams, 1st up, 2nd-4th promo (4 out of 16 quali [12 from Amat, 4 from Pro B]), 5-10 down)
+D) Regional Series (8 instances, 20 teams, 1st and 2nd direct up, 3rd - 8th promo 1)
+E) Local Qualifiers (8 instances, 24 teams, 1st and 2nd direct up, 3rd - 8th promo 1)

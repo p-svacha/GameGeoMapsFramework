@@ -1,0 +1,97 @@
+CHAMPIONS (12x1=12)
+1
+2
+3
+4
+5
+6
+--
+7
+8
+9
+10
+--
+11
+12
+
+vvvvvvvv
+DOWN: 2 direct, 4 to QUALI
+QUALI: 4 from CHAMPIONS, 8 from PRO-B: 12 teams for 4 spots
+UP: 2x1=2 direct, 2x3=6 to QUALI
+^^^^^^^^
+
+PRO B (16x2=32)
+1
+--
+2
+3
+4
+5
+--
+6
+7
+8
+--
+9
+10
+11
+12
+--
+13
+14
+15
+16
+
+vvvvvvvv
+DOWN: 2x4=8 direct, 2x4=8 to QUALI
+QUALI: 8 from PRO-B, 16 from AMAT: 24 teams for 8 spots
+UP: 4x2=8 direct, 4x4=16 to QUALI
+^^^^^^^^
+
+AMAT (20x4=80)
+1,2
+--
+3,4,5,6
+--
+7,8,9,10
+--
+11,12,13,14,15
+--
+16,17,18,19,20
+
+vvvvvvvv
+DOWN: 4x5=20 direct, 4x5=20 to QUALI
+QUALI: 20 from AMAT, 40 from REGIO: 60 teams for 16 spots (4x: 15 teams for 4 spots)
+UP: 8x3=24 direct, 8x5=40 to QUALI
+^^^^^^^^
+
+REGIO (20x8=160)
+1,2,3
+--
+4,5,6,7,8
+--
+7,8,9,10
+--
+11,12,13,14,15
+--
+16,17,18,19,20
+
+vvvvvvvv
+DOWN: 8x5=40 direct, 8x5=40 to QUALI
+QUALI: 40 from REGIO, 32 from LQ, 24 from PRE-QUALI: 96 teams for 48 spots
+PRE-QUALI: 8x6=48 from LQ: 48 teams for 24 spots
+UP: 8x4=32 direct, 8x4=32 to QUALI, 8x4=32 to PRE-QUALI
+^^^^^^^^
+
+LOCAL QUALIFIER (24x8=192)
+1,2,3,4 -> UP
+--
+5,6,7,8 -> QUALI
+--
+9,10,11,12,13,14 -> PRE-QUALI
+--
+15-24 nothing
+
+
+476 TEAMS
+
